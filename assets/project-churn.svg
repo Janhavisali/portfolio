@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none" role="img" aria-label="AI Customer Churn Prediction and Retention Streamlit machine learning dashboard UI">
+  <!-- Clean Streamlit Analytics Canvas -->
+  <rect width="1280" height="720" fill="#F1F5F9"/>
+
+  <!-- Left Streamlit Dark Slate Sidebar -->
+  <rect width="264" height="720" fill="#0F172A"/>
+  <text x="28" y="46" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">ChurnGuard ML</text>
+  <text x="28" y="67" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Streamlit Analytics App</text>
+  <line x1="24" y1="86" x2="240" y2="86" stroke="#1E293B"/>
+
+  <text x="28" y="118" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B">ACTIVE MODEL</text>
+  <rect x="28" y="130" width="208" height="38" rx="8" fill="#1E293B" stroke="#334155"/>
+  <circle cx="46" cy="149" r="5" fill="#38BDF8"/>
+  <text x="60" y="154" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">Decision Tree + KNN</text>
+
+  <text x="28" y="198" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B">RISK SEGMENT FILTER</text>
+  <rect x="28" y="212" width="208" height="34" rx="8" fill="#1E293B"/>
+  <circle cx="46" cy="229" r="5" fill="#E11D48"/>
+  <text x="60" y="234" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0">High Risk (&gt; 70%)</text>
+
+  <rect x="28" y="254" width="208" height="34" rx="8" fill="#1E293B"/>
+  <circle cx="46" cy="271" r="5" fill="#F59E0B"/>
+  <text x="60" y="276" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0">Medium Risk (35–70%)</text>
+
+  <rect x="28" y="296" width="208" height="34" rx="8" fill="#1E293B"/>
+  <circle cx="46" cy="313" r="5" fill="#0EA5E9"/>
+  <text x="60" y="318" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0">Low Risk (&lt; 35%)</text>
+
+  <text x="28" y="366" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B">PIPELINE STATUS</text>
+  <rect x="28" y="380" width="208" height="92" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="42" y="404" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#38BDF8">✓ Dataset Preprocessed</text>
+  <text x="42" y="427" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Missing values imputed</text>
+  <text x="42" y="447" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Features scaled (Pandas)</text>
+
+  <!-- Main Dashboard Header -->
+  <text x="296" y="48" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Customer Churn Prediction &amp; Retention Insights</text>
+  <text x="296" y="70" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#64748B">Scikit-learn Classification Dashboard • Evaluated on Accuracy, Precision, Recall &amp; F1-Score</text>
+
+  <!-- 4 KPI Stat Cards -->
+  <rect x="296" y="92" width="224" height="92" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="314" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#64748B">HIGH RISK CUSTOMERS</text>
+  <text x="314" y="156" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#E11D48">19.4%</text>
+  <rect x="426" y="136" width="76" height="22" rx="11" fill="#FFE4E6"/>
+  <text x="464" y="151" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#BE123C">High Risk</text>
+
+  <rect x="536" y="92" width="224" height="92" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="554" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#64748B">MEDIUM RISK</text>
+  <text x="554" y="156" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#D97706">27.8%</text>
+  <rect x="668" y="136" width="76" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="706" y="151" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Monitor</text>
+
+  <rect x="776" y="92" width="224" height="92" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="794" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#64748B">LOW RISK / RETAINED</text>
+  <text x="794" y="156" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#0284C7">52.8%</text>
+  <rect x="908" y="136" width="76" height="22" rx="11" fill="#E0F2FE"/>
+  <text x="946" y="151" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#0369A1">Healthy</text>
+
+  <rect x="1016" y="92" width="232" height="92" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="1034" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#64748B">MODEL F1-SCORE</text>
+  <text x="1034" y="156" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#4F46E5">0.89</text>
+  <rect x="1126" y="136" width="104" height="22" rx="11" fill="#EEF2FF"/>
+  <text x="1178" y="151" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#4338CA">91.2% Acc</text>
+
+  <!-- Middle Left: Risk Segmentation & Donut Visualization -->
+  <rect x="296" y="204" width="464" height="234" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="318" y="236" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Churn Risk Distribution</text>
+  <line x1="296" y1="254" x2="760" y2="254" stroke="#E2E8F0"/>
+
+  <!-- Crisp Segmented Donut -->
+  <circle cx="406" cy="342" r="56" stroke="#E2E8F0" stroke-width="20"/>
+  <circle cx="406" cy="342" r="56" stroke="#0EA5E9" stroke-width="20" stroke-dasharray="186 352" transform="rotate(-90 406 342)"/>
+  <circle cx="406" cy="342" r="56" stroke="#F59E0B" stroke-width="20" stroke-dasharray="98 352" stroke-dashoffset="-186" transform="rotate(-90 406 342)"/>
+  <circle cx="406" cy="342" r="56" stroke="#E11D48" stroke-width="20" stroke-dasharray="68 352" stroke-dashoffset="-284" transform="rotate(-90 406 342)"/>
+  <text x="406" y="338" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#0F172A">1,240</text>
+  <text x="406" y="357" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#64748B">Customers</text>
+
+  <!-- Right Bars inside Risk Card -->
+  <text x="500" y="294" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#BE123C">High Risk (241)</text>
+  <rect x="500" y="302" width="232" height="10" rx="5" fill="#FFE4E6"/>
+  <rect x="500" y="302" width="66" height="10" rx="5" fill="#E11D48"/>
+
+  <text x="500" y="340" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#B45309">Medium Risk (345)</text>
+  <rect x="500" y="348" width="232" height="10" rx="5" fill="#FEF3C7"/>
+  <rect x="500" y="348" width="108" height="10" rx="5" fill="#F59E0B"/>
+
+  <text x="500" y="386" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0369A1">Low Risk (654)</text>
+  <rect x="500" y="394" width="232" height="10" rx="5" fill="#E0F2FE"/>
+  <rect x="500" y="394" width="174" height="10" rx="5" fill="#0EA5E9"/>
+
+  <!-- Middle Right: Model Evaluation Metrics (Decision Tree vs KNN) -->
+  <rect x="780" y="204" width="468" height="234" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="802" y="236" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Decision Tree vs KNN Evaluation</text>
+  <rect x="1086" y="219" width="12" height="12" rx="3" fill="#4F46E5"/>
+  <text x="1104" y="229" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#475569">DT</text>
+  <rect x="1142" y="219" width="12" height="12" rx="3" fill="#0EA5E9"/>
+  <text x="1160" y="229" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#475569">KNN</text>
+  <line x1="780" y1="254" x2="1248" y2="254" stroke="#E2E8F0"/>
+
+  <!-- Bar Chart Columns -->
+  <line x1="816" y1="392" x2="1220" y2="392" stroke="#CBD5E1"/>
+  <!-- Accuracy -->
+  <rect x="844" y="282" width="24" height="110" rx="4" fill="#4F46E5"/>
+  <rect x="872" y="294" width="24" height="98" rx="4" fill="#0EA5E9"/>
+  <text x="870" y="414" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Accuracy</text>
+
+  <!-- Precision -->
+  <rect x="944" y="288" width="24" height="104" rx="4" fill="#4F46E5"/>
+  <rect x="972" y="300" width="24" height="92" rx="4" fill="#0EA5E9"/>
+  <text x="970" y="414" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Precision</text>
+
+  <!-- Recall -->
+  <rect x="1044" y="296" width="24" height="96" rx="4" fill="#4F46E5"/>
+  <rect x="1072" y="306" width="24" height="86" rx="4" fill="#0EA5E9"/>
+  <text x="1070" y="414" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Recall</text>
+
+  <!-- F1-Score -->
+  <rect x="1144" y="290" width="24" height="102" rx="4" fill="#4F46E5"/>
+  <rect x="1172" y="302" width="24" height="90" rx="4" fill="#0EA5E9"/>
+  <text x="1170" y="414" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569">F1-Score</text>
+
+  <!-- Bottom Panel: Retention Action Table -->
+  <rect x="296" y="458" width="952" height="236" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="318" y="492" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Customer Retention Recommendations</text>
+  <line x1="296" y1="510" x2="1248" y2="510" stroke="#E2E8F0"/>
+
+  <!-- Table Header -->
+  <text x="322" y="534" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">CUSTOMER ID</text>
+  <text x="488" y="534" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">RISK TIER</text>
+  <text x="668" y="534" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">CHURN PROBABILITY</text>
+  <text x="900" y="534" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748B">RECOMMENDED RETENTION ACTION</text>
+
+  <!-- Row 1 -->
+  <rect x="314" y="548" width="916" height="40" rx="8" fill="#FFF1F2"/>
+  <text x="328" y="573" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">CUST-1042</text>
+  <rect x="488" y="556" width="82" height="24" rx="12" fill="#FFE4E6"/>
+  <text x="529" y="572" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#BE123C">High Risk</text>
+  <text x="670" y="573" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#E11D48">86.4%</text>
+  <text x="900" y="573" font-family="Inter, system-ui, sans-serif" font-size="12.5" fill="#334155">Priority outreach + 20% annual plan discount</text>
+
+  <!-- Row 2 -->
+  <rect x="314" y="596" width="916" height="40" rx="8" fill="#FFFBEB"/>
+  <text x="328" y="621" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">CUST-1089</text>
+  <rect x="488" y="604" width="94" height="24" rx="12" fill="#FEF3C7"/>
+  <text x="535" y="620" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#B45309">Medium Risk</text>
+  <text x="670" y="621" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#D97706">52.1%</text>
+  <text x="900" y="621" font-family="Inter, system-ui, sans-serif" font-size="12.5" fill="#334155">Send personalized feature onboarding guide</text>
+
+  <!-- Row 3 -->
+  <rect x="314" y="644" width="916" height="40" rx="8" fill="#F0F9FF"/>
+  <text x="328" y="669" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">CUST-1104</text>
+  <rect x="488" y="652" width="80" height="24" rx="12" fill="#E0F2FE"/>
+  <text x="528" y="668" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#0369A1">Low Risk</text>
+  <text x="670" y="669" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0284C7">11.8%</text>
+  <text x="900" y="669" font-family="Inter, system-ui, sans-serif" font-size="12.5" fill="#334155">Stable engagement — maintain loyalty perks</text>
+</svg>

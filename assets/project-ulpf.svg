@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none" role="img" aria-label="Universal Log Preprocessing Framework dark cybersecurity terminal and OCSF monitor UI">
+  <!-- Deep Dark Navy & Black Cybersecurity Console -->
+  <rect width="1280" height="720" fill="#060911"/>
+
+  <!-- Subtle Technical Grid -->
+  <defs>
+    <pattern id="ulpf-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#ulpf-grid)"/>
+
+  <!-- Top Terminal / SIEM Window Bar -->
+  <rect width="1280" height="58" fill="#0B1120"/>
+  <line x1="0" y1="58" x2="1280" y2="58" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="32" cy="29" r="6" fill="#EF4444"/>
+  <circle cx="54" cy="29" r="6" fill="#F59E0B"/>
+  <circle cx="76" cy="29" r="6" fill="#22C55E"/>
+
+  <text x="108" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="700" fill="#E2E8F0">ULPF // Universal Log Preprocessing Framework</text>
+
+  <!-- Live Status Badges -->
+  <rect x="820" y="15" width="214" height="28" rx="6" fill="#052E16" stroke="#166534"/>
+  <circle cx="836" cy="29" r="4.5" fill="#22C55E"/>
+  <text x="850" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4ADE80">AIR-GAPPED • LOCAL OLLAMA</text>
+
+  <rect x="1048" y="15" width="196" height="28" rx="6" fill="#082F49" stroke="#0369A1"/>
+  <text x="1146" y="34" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">SHA-256 INTEGRITY ON</text>
+
+  <!-- Top Telemetry Metrics Strip -->
+  <rect x="32" y="78" width="290" height="84" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="52" y="104" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#64748B">EVENTS PROCESSED</text>
+  <text x="52" y="140" font-family="JetBrains Mono, Consolas, monospace" font-size="26" font-weight="700" fill="#38BDF8">1,482 / sec</text>
+
+  <rect x="342" y="78" width="290" height="84" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="362" y="104" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#64748B">TARGET SCHEMA</text>
+  <text x="362" y="140" font-family="JetBrains Mono, Consolas, monospace" font-size="26" font-weight="700" fill="#E2E8F0">OCSF v1.3</text>
+
+  <rect x="652" y="78" width="290" height="84" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="672" y="104" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#64748B">SHA-256 VERIFICATION</text>
+  <text x="672" y="140" font-family="JetBrains Mono, Consolas, monospace" font-size="26" font-weight="700" fill="#22C55E">100% VALID</text>
+
+  <rect x="962" y="78" width="286" height="84" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="982" y="104" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#64748B">NETWORK DEPENDENCY</text>
+  <text x="982" y="140" font-family="JetBrains Mono, Consolas, monospace" font-size="26" font-weight="700" fill="#4ADE80">0 EXTERNAL</text>
+
+  <!-- Left Terminal Pane: Raw Multi-Format Log Stream -->
+  <rect x="32" y="182" width="600" height="442" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="32" y="182" width="600" height="40" rx="12" fill="#0F172A"/>
+  <line x1="32" y1="222" x2="632" y2="222" stroke="#1E293B"/>
+  <text x="52" y="207" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" font-weight="700" fill="#38BDF8">INBOUND RAW LOG STREAM (syslog / auth / nginx)</text>
+
+  <!-- Raw Log Line 1 -->
+  <rect x="48" y="240" width="568" height="62" rx="8" fill="#060911" stroke="#1E293B"/>
+  <text x="64" y="264" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#22C55E">[AUTH]</text>
+  <text x="120" y="264" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#CBD5E1">Dec 08 15:40:12 srv01 sshd[4412]: Failed password</text>
+  <text x="64" y="286" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#64748B">src_ip=192.168.14.88 port=51422 proto=TCP</text>
+
+  <!-- Raw Log Line 2 -->
+  <rect x="48" y="314" width="568" height="62" rx="8" fill="#060911" stroke="#1E293B"/>
+  <text x="64" y="338" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#38BDF8">[HTTP]</text>
+  <text x="120" y="338" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#CBD5E1">10.0.4.19 - "POST /api/v1/token" 401 512ms</text>
+  <text x="64" y="360" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#64748B">parser=nginx_access -&gt; normalizing to OCSF</text>
+
+  <!-- Raw Log Line 3 -->
+  <rect x="48" y="388" width="568" height="62" rx="8" fill="#060911" stroke="#1E293B"/>
+  <text x="64" y="412" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#22C55E">[HASH]</text>
+  <text x="120" y="412" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#CBD5E1">sha256_on_arrival: 9f86d081884c7d659a2feaa0c55ad</text>
+  <text x="64" y="434" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#4ADE80">evidence_preserved=true • tamper_check=PASSED</text>
+
+  <!-- Raw Log Line 4 -->
+  <rect x="48" y="462" width="568" height="62" rx="8" fill="#060911" stroke="#1E293B"/>
+  <text x="64" y="486" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#38BDF8">[OLLAMA]</text>
+  <text x="136" y="486" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#CBD5E1">infer_schema(raw_event) -&gt; class_uid=3002 (24ms)</text>
+  <text x="64" y="508" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#64748B">endpoint=127.0.0.1:11434 • mode=offline</text>
+
+  <!-- Raw Log Line 5 -->
+  <rect x="48" y="536" width="568" height="68" rx="8" fill="#071B12" stroke="#166534"/>
+  <text x="64" y="563" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ADE80">✓ PIPELINE READY: 3,914 raw logs -&gt; standardized OCSF</text>
+  <text x="64" y="587" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#86EFAC">FastAPI worker pool: 4/4 healthy • Docker container active</text>
+
+  <!-- Right Pane: Standardized OCSF JSON Output -->
+  <rect x="652" y="182" width="596" height="442" rx="12" fill="#0B1120" stroke="#0369A1" stroke-width="1.5"/>
+  <rect x="652" y="182" width="596" height="40" rx="12" fill="#0F172A"/>
+  <line x1="652" y1="222" x2="1248" y2="222" stroke="#1E293B"/>
+  <text x="672" y="207" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ADE80">NORMALIZED OCSF OUTPUT (ocsf_event.json)</text>
+
+  <text x="676" y="258" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#94A3B8">{</text>
+  <text x="700" y="288" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"class_uid"<tspan fill="#E2E8F0">: </tspan><tspan fill="#4ADE80">3002</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="700" y="318" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"class_name"<tspan fill="#E2E8F0">: </tspan><tspan fill="#A7F3D0">"Authentication"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="700" y="348" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"category_name"<tspan fill="#E2E8F0">: </tspan><tspan fill="#A7F3D0">"Identity &amp; Access Management"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="700" y="378" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"severity"<tspan fill="#E2E8F0">: </tspan><tspan fill="#FBBF24">"Medium"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="700" y="408" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"src_endpoint"<tspan fill="#E2E8F0">: { </tspan><tspan fill="#38BDF8">"ip"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#A7F3D0">"192.168.14.88"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#38BDF8">"port"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#4ADE80">51422</tspan><tspan fill="#E2E8F0"> }</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="700" y="438" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"integrity"<tspan fill="#E2E8F0">: {</tspan></text>
+  <text x="724" y="468" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"algorithm"<tspan fill="#E2E8F0">: </tspan><tspan fill="#A7F3D0">"SHA-256"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="724" y="498" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"digest"<tspan fill="#E2E8F0">: </tspan><tspan fill="#4ADE80">"9f86d081884c7d659a2feaa0c55ad015"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="724" y="528" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"verified"<tspan fill="#E2E8F0">: </tspan><tspan fill="#22C55E">true</tspan></text>
+  <text x="700" y="558" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#E2E8F0">},</text>
+  <text x="700" y="588" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#38BDF8">"air_gapped_engine"<tspan fill="#E2E8F0">: </tspan><tspan fill="#A7F3D0">"ollama-local"</tspan></text>
+  <text x="676" y="614" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#94A3B8">}</text>
+
+  <!-- Bottom Command Prompt Bar -->
+  <rect x="32" y="642" width="1216" height="52" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="54" y="673" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#22C55E">janhavi@ulpf-sec:~$</text>
+  <text x="234" y="673" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" fill="#E2E8F0">docker compose up ulpf-fastapi-ollama --air-gapped</text>
+  <rect x="668" y="658" width="9" height="19" fill="#38BDF8"/>
+</svg>
